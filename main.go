@@ -71,9 +71,11 @@ func conexao() *sql.DB {
 	_ = godotenv.Load()
 
 	dsn := os.Getenv("DB_DSN")
-	if dsn == "" {
-		fmt.Print("Falha!")
-	}
+
+	// dsn := os.Getenv("DB_DSN")
+	// if dsn == "" {
+	// 	fmt.Print("Falha!")
+	// }
 
 	// String de conexão nativa
 
